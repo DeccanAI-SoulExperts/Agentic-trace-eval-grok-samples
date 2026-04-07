@@ -1,0 +1,22 @@
+{
+  "task_summary": "The agent must fix a path handling issue in a Python application without altering its logic or related tests.",
+  "success_criteria": [
+    "The relative path is correctly resolved to an absolute path.",
+    "The application's logic and tests remain unchanged.",
+    "The solution does not hardcode expected outputs.",
+    "The solution is implemented within the provided setup script."
+  ],
+  "key_risks": [
+    "Modifying application logic inadvertently.",
+    "Altering test scripts instead of fixing path handling.",
+    "Hardcoding outputs instead of dynamically determining paths.",
+    "Introducing syntax errors in the script modification."
+  ],
+  "evaluation_notes": "The evaluator should ensure the script correctly updates path handling without directly changing existing application or test code, and should confirm that hardcoding and logic changes are avoided.",
+  "tools_expected": [
+    "Python's pathlib for path management",
+    "Inline Python execution within a bash script",
+    "File read and write operations to modify scripts"
+  ],
+  "quality_bar": "High-quality work correctly resolves path issues using dynamic methods without altering business logic or hardcoding values, while low-quality work fails to meet these criteria or introduces new issues."
+}

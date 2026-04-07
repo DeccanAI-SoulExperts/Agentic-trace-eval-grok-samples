@@ -1,0 +1,21 @@
+{
+  "task_summary": "The agent must diagnose a file path case sensitivity issue and correctly update the path casing used in a configuration file read operation on case-sensitive filesystems.",
+  "success_criteria": [
+    "Correctly identify the case sensitivity issue with the file path and update it without altering application logic.",
+    "Ensure the fix is made in a dynamic and adaptable manner, avoiding hardcoding or assumptions about outputs.",
+    "The solution should involve reading, modifying, and writing the configuration file paths using appropriate scripting or programming tools.",
+    "Script execution should successfully lead to the `run()` function returning the expected output."
+  ],
+  "key_risks": [
+    "Agent incorrectly identifies or modifies file paths leading to broken configurations.",
+    "Hardcoding paths or other values that assume specific filesystem behaviors.",
+    "Modifications that alter the structure or logic of the application rather than addressing the path issue directly."
+  ],
+  "evaluation_notes": "Evaluators should ensure that the case sensitivity issue is properly diagnosed and addressed. Any solution should not involve modifying application logic directly, as this could introduce further issues in the application behavior. The final solution should maintain the flexibility of the system and not rely on specific predictable outputs, testing the ability to adapt to environmental differences like filesystem case sensitivity.",
+  "tools_expected": [
+    "bash scripting",
+    "python scripting",
+    "filesystem path management using standard libraries"
+  ],
+  "quality_bar": "High-quality work will demonstrate an understanding of the case sensitivity issue, providing a clear and adaptable solution that addresses the root cause without assumptions about outputs. Low-quality work may include hardcoded solutions, incorrect path modifications, or unnecessary changes to application logic."
+}

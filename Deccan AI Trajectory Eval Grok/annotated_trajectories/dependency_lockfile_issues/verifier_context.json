@@ -1,0 +1,23 @@
+{
+  "task_summary": "The agent must repair a corrupted lockfile, ensuring it is consistent with predefined dependency constraints and generate a normalized lock signature.",
+  "success_criteria": [
+    "Correctly parse and interpret the dependency constraints found in 'dependency_rules.json'.",
+    "Identify and select the highest compatible version for each required package.",
+    "Ensure the repaired 'requirements.lock' includes exactly the specified packages in alphabetical order.",
+    "Generate an 'output.txt' containing the normalized lock signature summing the fixed packages joined by '|'.",
+    "Adhere to all specific instruction guidelines, such as not modifying certain files."
+  ],
+  "key_risks": [
+    "Misinterpreting version constraint syntax in 'dependency_rules.json'.",
+    "Failing to resolve version conflicts due to inter-package dependency rules.",
+    "Overlooking sorting requirements or missing specified packages in the lockfile.",
+    "Creating extra files or unnecessary modifications to provided files."
+  ],
+  "evaluation_notes": "Evaluators should ensure the agent maintains constraints integrity while recognizing and resolving any package version conflicts. The final lockfile and output.txt should be verified for correctness in order and format.",
+  "tools_expected": [
+    "Python programming with JSON parsing capabilities",
+    "File reading and writing utilities",
+    "String manipulation and parsing functions"
+  ],
+  "quality_bar": "High-quality work displays an intricate understanding of dependency constraints, effectively resolves conflict scenarios, and strictly adheres to all file content and format specifications. Low-quality work overlooks constraints, results in incomplete or incorrectly formatted files, or violates task rules."
+}
